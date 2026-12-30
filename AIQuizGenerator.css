@@ -1,0 +1,141 @@
+.quiz-container {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.quiz-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.quiz-header h1 {
+  color: #5b35c9;
+}
+
+.quiz-header p {
+  color: #777;
+}
+
+.quiz-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quiz-settings label {
+  font-weight: bold;
+  color: #333;
+}
+
+.quiz-settings input,
+.quiz-settings select {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.generate-btn,
+.submit-btn {
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #6542d5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover,
+.submit-btn:hover {
+  background: #4525a5;
+}
+
+.generate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.questions-section h2 {
+  color: #5432b5;
+}
+
+.question-card {
+  background: #f8f7ff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border-left: 5px solid #6542d5;
+}
+
+.question-card h3 {
+  color: #292345;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+  background: #eee9ff;
+}
+
+.option-btn.selected {
+  background: #e5ddff;
+  border: 2px solid #6542d5;
+}
+
+.option-btn.correct {
+  background: #d5f5df;
+  border: 2px solid #28a745;
+}
+
+.option-btn.incorrect {
+  background: #ffe0e0;
+  border: 2px solid #dc3545;
+}
+
+.explanation {
+  margin-top: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.result-card {
+  text-align: center;
+  padding: 25px;
+  margin-top: 25px;
+  background: #f0edff;
+  border-radius: 12px;
+}
+
+.result-card h1 {
+  font-size: 45px;
+  color: #6542d5;
+}
+
+@media (max-width: 600px) {
+  .quiz-container {
+    margin: 10px;
+    padding: 18px;
+  }
+}
